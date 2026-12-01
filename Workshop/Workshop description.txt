@@ -1,0 +1,90 @@
+[img]https://i.imgur.com/1EqyarL.png[/img]
+[HR][/HR] 
+[img]https://i.imgur.com/txCq9p1.png[/img]
+[code][h1]Overview[/h1]
+[list][h2]This mod allows you change node type and shape[/h2][/list]
+[/code]
+
+This is renewal version of original [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2085403475]Node Controller[/url] by [url=https://steamcommunity.com/profiles/76561198109315306/myworkshopfiles/]kian.zarrin[/url] with improved UI/UX.
+The new UI allows you to make the perfect intersection with just a few clicks.
+
+Node Controller Renewal supports importing original Node Controller data, but not completely. Some intersections may require manual adjustment. 
+To start use Node Controller Renewal you should disable original Node Controller and subscribe to [url=https://steamcommunity.com/workshop/filedetails/?id=2040656402]Harmony[/url]
+[code]
+[h3][b]WARNING[/b]: If you import data from original Node Controller and make new save, you will no longer be able to use the original Node Controller on this map.[/h3]
+[/code]
+
+[HR][/HR] 
+[h1]What’s Included[/h1]
+[list] 
+[*] Change node type and shape.
+[*] Make intersection sloped.
+[*] Change segment ends offset, shift, rotate, twist, slope and stretch.
+[*] Alignment of roads with each other.
+[*] Add Crosswalks and UTurns.
+[*] Hide crosswalk markings (required [url=https://steamcommunity.com/workshop/filedetails/?id=1934023593]Hide Crosswalk mod[/url])
+[*] Move It integration.
+[*] Save data in intersection assets.
+[*] Translation into languages: Chinese, Dutch, Finnish, French, German, Indonesian, Italian, Japanese, Korean, Malay, Polish, Portuguese, Russian, Spanish, Turkish
+[/list]
+
+[HR][/HR] 
+[h1]How activate[/h1]
+[olist]
+[*] Press Ctrl+N (You can change binding shortcut in mod settings)
+[*] Open Road panel and press button [img]https://i.imgur.com/Itw4p0H.png[/img]
+
+[*] Use [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2255219025]UnifiedUI[/url] mod
+[/olist]
+
+[HR][/HR]
+[h1]Support[/h1]
+If you have any problems with mod or errors occur, you should describe your problem as much detailed as possible, comments like “mod does not work” will be ignored.
+Also, you should provide the game log, comments about errors without game log will be ignored too. Read [url=https://steamcommunity.com/sharedfiles/filedetails/?id=463645931]here[/url] how to share log. 
+
+Although, the best way to solve problems is joining to my discord and write to [b]#Support[/b] channel, unfortunately, steam comments is very useless for conversation. 
+
+[url=https://discord.gg/NnwhuBKMqj][h3]Join discord server[/h3]
+[img]https://i.imgur.com/bnDNN2x.png[/img][/url]
+
+[HR][/HR]
+[h1]Source code[/h1]
+[url=https://github.com/MacSergey/NodeController30][h3]Get from GitHub[/h3][img]https://i.imgur.com/DczUXYq.png[/img][/url]
+
+[HR][/HR]
+[h1]Translations[/h1]
+If you want to help improve existing translations or you want to translate into your own language (ask to add it to the translation project).
+
+[url=https://crowdin.com/project/node-controller-renewal][h3]Translate on Crowdin[/h3][img]https://i.imgur.com/uG2NKvG.png[/img][/url]
+
+[HR][/HR]
+[h1]Thank you for your help in development, testing and translation:[/h1]
+[list]
+[*] [url=https://steamcommunity.com/profiles/76561198109315306/myworkshopfiles/]kian.zarrin[/url] (Author of original Node Controller)
+[*] [url=https://steamcommunity.com/profiles/76561198855893485]Almi[/url] (Spanish translation)
+[*] Annyeong1 (Korean translation)
+[*] [url=https://steamcommunity.com/id/chameleonlifede/]Chamëleon[/url] (German translation)
+[*] [url=https://steamcommunity.com/id/citadino/]Citadino[/url] (Spanish translation)
+[*] [url=https://steamcommunity.com/id/claude_speed_]Claude_Speed[/url] (Chinese translation)
+[*] [url=https://steamcommunity.com/id/Dogg_One]Dogg1[/url] (Finnish translation)
+[*] [url=http://instagram.com/fizzy_lafizz]Fizzy_LaFizz[/url] (Indonesian translation)
+[*] [url=https://steamcommunity.com/id/gocaspro13/]GOCAS[/url] (Portugal translation)
+[*] John Deehe (French translation)
+[*] [url=https://steamcommunity.com/id/koesj]Koesj[/url](Testing)
+[*] [url=https://steamcommunity.com/profiles/76561198038296068/]KoXz [/url](Czech translation)
+[*] [url=https://github.com/kevinlin18]kevinlin18[/url] (Chinese translation)
+[*] [url=https://steamcommunity.com/profiles/76561198141193559]krzychu124[/url]
+[*] [url=https://steamcommunity.com/id/mrlojnat/]MrLojnat[/url] (French translation)
+[*] [url=https://steamcommunity.com/profiles/76561198153118551/]PELLQ[/url] (Turkish translation)
+[*] raistlin46 (Italian translation)
+[*] [url=https://steamcommunity.com/profiles/76561198087011973/]ristrettoridder[/url] (Dutch translation)
+[*] [url=https://steamcommunity.com/id/shg166yh/]shg166[/url] (Japanese translation)
+[*] [url=https://steamcommunity.com/profiles/76561198076859879/]Sheep[/url] (Workshop preview)
+[*] [url=https://steamcommunity.com/profiles/76561199002364272/]Svis[/url] (French translation)
+[*] [url=https://steamcommunity.com/id/Syvies/]Syvies[/url] (French translation)
+[*] [url=https://steamcommunity.com/id/teengamer37/]Teengamer 37[/url] (Romanian translation)
+[*] [url=https://steamcommunity.com/id/mrwoozie/]Woozie[/url] (Polish translation)
+[*] [url=https://steamcommunity.com/id/mnh48/]Yaya MNH48[/url] (Malay translation)
+[/list]
+
+[HR][/HR][i]For full transparency: I am an employee at Colossal Order, however this is my personal account and as such all opinions, content and contributions to the community reflect my own views and interests, and are not created nor maintained as part of my job. Like all user generated content, this is not officially supported content and should be used at your own risk.[/i]
